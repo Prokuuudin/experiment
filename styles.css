@@ -1,0 +1,48 @@
+:root{
+  --bg:#f7f8fb;
+  --accent:#4f46e5;
+  --text:#0f172a;
+  --muted:#64748b;
+}
+html{scroll-behavior:smooth}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:var(--bg);}
+.container{max-width:1000px;margin:0 auto;padding:32px}
+.site-header{background:transparent;padding:12px 0}
+.logo{height:40px}
+.nav{float:right}
+.nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+.hero{background:linear-gradient(135deg,#eef2ff 0%, #fff 100%);padding:80px 0;border-radius:8px;margin:24px 0}
+.hero h1{margin:0 0 12px;font-size:2rem}
+.hero p{margin:0 0 20px;color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none}
+.features{margin:40px 0}
+.features h2{margin-bottom:18px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;padding:20px;border-radius:8px;box-shadow:0 6px 18px rgba(12,13,20,0.06)}
+.card h3{margin-top:0}
+.contact{margin:40px 0}
+form input,form textarea{width:100%;padding:12px;border:1px solid #e6eef6;border-radius:8px;margin:8px 0}
+.site-footer{padding:24px 0;color:var(--muted);text-align:center}
+
+@media(max-width:800px){
+  .cards{grid-template-columns:1fr}
+  .nav{display:none}
+  .hero{padding:40px 0}
+}
+
+/* Navigation toggle */
+.nav-toggle{display:none;border:0;background:transparent;font-size:20px;cursor:pointer}
+.nav a.active{color:var(--accent);font-weight:600}
+
+/* Modal */
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,23,0.4);visibility:hidden;opacity:0;transition:opacity .18s ease}
+.modal[aria-hidden="false"]{visibility:visible;opacity:1}
+.modal-content{background:#fff;padding:20px;border-radius:12px;max-width:420px;width:90%;box-shadow:0 10px 40px rgba(12,13,20,0.12);text-align:center}
+.modal-close{position:absolute;right:12px;top:12px;border:0;background:transparent;font-size:20px;cursor:pointer}
+
+@media(max-width:800px){
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;right:16px;top:64px;background:#fff;padding:12px;border-radius:8px;box-shadow:0 8px 24px rgba(12,13,20,0.06);display:none}
+  .nav.show{display:block}
+}

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Василий — разговоры с предметами. Индивидуальные сессии и необычные истории.">
+  <title>Василий — Разговоры с предметами</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <img src="assets/logo.svg" alt="Logo" class="logo">
+      <button class="nav-toggle" aria-expanded="false" aria-label="Открыть меню">☰</button>
+      <nav class="nav" role="navigation" aria-label="Главное меню">
+        <a href="index.html">Главная</a>
+        <a href="about.html">О Василии</a>
+        <a href="services.html">Услуги</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main role="main">
+    <section class="hero" id="hero">
+      <div class="container">
+        <h1>Василий — специалист по общению с предметами</h1>
+        <p>Индивидуальные сессии и консультации от человека с чувством юмора и искренним подходом. Василий помогает услышать историю ваших вещей и посмотреть на привычное по-новому.</p>
+        <a class="btn" href="services.html">Узнать услуги</a>
+      </div>
+    </section>
+
+    <section id="features" class="features container" aria-labelledby="features-heading">
+      <h2 id="features-heading">Чем полезен Василий</h2>
+      <div class="cards">
+        <article class="card"><h3>Новые взгляды</h3><p>Василий поможет найти необычное значение в обычных вещах.</p></article>
+        <article class="card"><h3>Эмоциональная разгрузка</h3><p>Простые беседы помогают выпустить накопленное и улыбнуться.</p></article>
+        <article class="card"><h3>Подарок и развлечения</h3><p>Индивидуальные истории для друзей или семейных вечеров.</p></article>
+      </div>
+    </section>
+
+    <section id="testimonials" class="container">
+      <h2>Отзывы</h2>
+      <div class="cards">
+        <article class="card"><p>«Василий поговорил с моим старым будильником — и он снова зазвенел не только физически, но и в душе» — Марина</p></article>
+        <article class="card"><p>«Сессия с Василием была тёплой и неожиданной. Рекомендую как подарок.» — Олег</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Записаться на сессию</h2>
+      <p>Оставьте заявку — Василий свяжется и согласует удобное время (обычно отвечает в пределах 48 часов).</p>
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="text" name="subject" placeholder="Тема (например: беседа с чайником)">
+        <textarea name="message" placeholder="Кратко опишите запрос" rows="4"></textarea>
+        <button class="btn" type="submit">Отправить заявку</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">© 2026 Василий — разговоры с предметами. Все права защищены.</div>
+  </footer>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button class="modal-close" aria-label="Закрыть">×</button>
+      <h3>Спасибо!</h3>
+      <p>Заявка отправлена. Василий скоро свяжется с вами.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
